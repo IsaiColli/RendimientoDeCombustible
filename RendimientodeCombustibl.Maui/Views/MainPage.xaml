@@ -75,7 +75,10 @@
                 <Label
                     Grid.Row="1"
                     Grid.Column="0"
-                    Text="14.55km/litro"/>
+                    Text="14.55 km/litro"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"/>
                 <Label
                     Grid.Row="2"
                     Grid.Column="0"
@@ -83,7 +86,10 @@
                 <Label
                     Grid.Row="3"
                     Grid.Column="0"
-                    Text="6.88 litros por 100 km"/>
+                    Text="6.88 litros por 100 km"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"/>
 
             </Grid>
                                   
