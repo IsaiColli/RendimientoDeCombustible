@@ -30,7 +30,7 @@
                     Grid.Row="0"
                     Grid.Column="1"
                     Grid.ColumnSpan="2"
-                    Text="160"
+                    Text="{Binding Path=Distancia}"
                     BackgroundColor="WhiteSmoke"/>
                 <Label
                     Grid.Row="1"
@@ -43,7 +43,7 @@
                     Grid.Row="1"
                     Grid.Column="1"
                     Grid.ColumnSpan="2"
-                    Text="11"
+                    Text="{Binding Path=Litro}"
                     BackgroundColor="WhiteSmoke"/>
             </Grid>
         </Border>
@@ -53,9 +53,11 @@
             HorizontalOptions="Center"
             Spacing="24">
             <Button
-                Text="Calcular"/>
+                Text="Calcular"
+                Command="{Binding Path=CalcularCommand}"/>
             <Button
-                Text="Limpiar"/>
+                Text="Limpiar"
+                Command="{Binding Path=LimpiarCommand}"/>
         </HorizontalStackLayout>
 
         <Border
@@ -75,7 +77,7 @@
                 <Label
                     Grid.Row="1"
                     Grid.Column="0"
-                    Text="14.55 km/litro"
+                    Text="{Binding Path=Rendkm}"
                     HorizontalOptions="Center"
                     FontAttributes="Bold"
                     FontSize="Medium"/>
@@ -86,7 +88,7 @@
                 <Label
                     Grid.Row="3"
                     Grid.Column="0"
-                    Text="6.88 litros por 100 km"
+                    Text="{Binding Path=Rendlit}"
                     HorizontalOptions="Center"
                     FontAttributes="Bold"
                     FontSize="Medium"/>
